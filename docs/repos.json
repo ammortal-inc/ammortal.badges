@@ -37,6 +37,7 @@
     "chamber.telemetry",
     "chamber.network-mgr",
     "chamber.experience-studio",
-    "chamber.coroner-mgr"
+    "chamber.coroner-mgr",
+    "ammortal.identity"
   ]
 }
